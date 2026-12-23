@@ -1,0 +1,12 @@
+# 排除虛擬環境
+venv/
+.venv/
+
+# 排除存放 API Key 的環境變數檔（絕對不能上傳！）
+.env
+
+# 排除 Python 暫存檔
+__pycache__/
+
+# 排除本機向量資料庫
+chroma_db/
